@@ -64,3 +64,6 @@ devtools::install_github("dawidh15/DMtemplates")
 ```
 
 Luego busca `Archivo --> Nuevo Archivo --> R Markdown`. Luego, buscar la opción `Desde plantilla` (*From Template*), y escoger `Reporte APA (DMtemplates)`.  Escoge alguna carpeta para guardar los archivos. Luego da click en `knit`. Un reporte PDF con varios tips de escritura debería generarse.
+
+
+![Reporte Apa](https://github.com/dawidh15/dinPob/blob/master/figuras/newAPAreport.png)
