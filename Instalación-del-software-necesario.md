@@ -24,7 +24,19 @@ Mendeley tiene una herramienta para uso directo en paquetes de oficina, como Mic
 
 ## Configuración de *Mendeley Desktop*
 
-Una vez instalado el programa, ve a `Tools` --> `Options` --> `Document Details`. 
+-  Una vez instalado el programa, ve a `Tools` --> `Options` --> `Document Details`. 
+
+-  Para cada `Tipo de Documento` (*Document Type*), asegúrate de marcar *Citation Key*.
+
+-  Ve a la pestaña `Bibtex`, y marca
+
+    -  `Escape LaTeX special characters`
+
+    -  `Enable Bibtex syncing`
+
+    - `Create one Bibtex file per group`. (escoge una ruta apropiada)
+
+Este [video](https://youtu.be/5Uc4e6ULzI4) muestra los pasos de instalación. Solo omite los pasos relacionados con la Universidad de Navarra, porque el tutorial está hecho para sus estudiantes. Todo lo demás, son procedimientos normales de instalación y uso. Durante el curso veremos específicamente, cómo utilizar *Mendeley* y *Rmarkdown*.
 
 # LaTeX (procesador de texto)
 
@@ -41,6 +53,8 @@ Latex manejará muchos elementos de formato por nosotros, como la numeración de
 -  Digita `miktex update (admin)`, en el menú de inicio y actualiza todos los paquetes.
 
 -  Digita `miktex package manager (admin)` en el menú inicio. Asegúrate de instalar `xetex`, `miktex-xetex` y `xetexfontinfo`. Esto es fundamental para correr las plantillas de los reportes que utilizaremos.
+
+**NOTA:** Si durante la instalación se piden permisos para instalar `Bibtex` y `MakeIndex`, dale OK. Son extensiones importantes que vamos a necesitar.
 
 # Paquetes de R
 
@@ -67,6 +81,8 @@ Trata de modificar algunas líneas, y explorar las opciones.
 - [Cheatsheet](https://www.rstudio.com/wp-content/uploads/2016/03/rmarkdown-cheatsheet-2.0.pdf)
 
 # Prueba con plantillas APA
+
+**IMPORTANTE**. Escoge una carpeta que no esté sincronizada en la nube, o pausa la sincronización, mientras trabajes en el documento.
 
 En la consola de R digita las siguientes líneas:
 
