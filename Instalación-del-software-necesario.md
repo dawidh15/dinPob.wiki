@@ -14,6 +14,18 @@ RStudio es una organización que ha desarrollado una interfase para trabajar en 
 
 Aquí un video que resume los pasos anteriores [Instalar R y RStudio en Windows](https://youtu.be/1WXgaa2Spp0)
 
+# Mendeley Desktop
+
+Mendeley es un gestor de referencias bibliográficas. Tiene una versión en línea y otra local (*Mendeley Desktop*). Con Medeley puedes archivar la información bibliográfica de artículos científicos, libros, reportes, conferencias, etc. Una vez que toda la información importante se ha cargado, Mendeley automáticamente dará el formato apropiado según el estilo de revista o manual de citación que se le indique.
+
+Mendeley tiene una herramienta para uso directo en paquetes de oficina, como Microsoft Word o Libreoffice Writer. Pero también puede exportar en formato *BibTex*, que será el que utilizaremos en el curso.
+
+[Descarga Mendeley aquí](https://www.mendeley.com/download-desktop/)
+
+## Configuración de *Mendeley Desktop*
+
+Una vez instalado el programa, ve a `Tools` --> `Options` --> `Document Details`. 
+
 # LaTeX (procesador de texto)
 
 Latex (pronunciado Latec) es un programa diseñado para dar una presentación impecable a documentos científicos. Su aprendizaje es algo lento y tedioso, pero gracias a los desarrolladores de RStudio, podemos utilizar el poder de Latex, utilizando un lenguaje mucho más sencillo llamado *markdown*.
