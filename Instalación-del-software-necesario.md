@@ -34,7 +34,7 @@ Latex manejará muchos elementos de formato por nosotros, como la numeración de
 
 Una vez en RStudio, buscamos 
 
-![Cómo instalar un paquete en R]("C:\localRepos\dinPob\docs\installPackage.png")
+![Cómo instalar un paquete en R]("https://github.com/dawidh15/dinPob/blob/master/figuras/installPackage.png")
 
 
 
