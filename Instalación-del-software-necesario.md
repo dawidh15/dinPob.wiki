@@ -32,9 +32,25 @@ Latex manejará muchos elementos de formato por nosotros, como la numeración de
 
 # Paquetes de R
 
-Una vez en RStudio, buscamos 
+Una vez en RStudio, buscamos el panel de `paquetes` o *packages*, da click en `install` y digita `rmarkdown`. La casilla `instalar dependencias` debe estar marcada.
 
-![Cómo instalar un paquete en R]("https://github.com/dawidh15/dinPob/blob/master/figuras/installPackage.png")
+![Cómo instalar un paquete en R](https://github.com/dawidh15/dinPob/blob/master/figuras/installPackage.png)
 
+Este es el procedimiento para instalar cualquier paquete en **R**
 
+# Prueba con *rmarkdown*
+
+En RStudio, buscamos `nuevo archivo` --> `R Markdown`.  Probablemente nos pedirá instalar algunos programas adicionales. Entonces damos OK a todo.
+
+Escoge el formato PDF y OK.
+
+Ubica el botón `knit to PDF`. Luego de un momento, debería generarse un PDF con un poco de texto demostrativo de cómo utilizar **rmarkdown**.
+
+Trata de modificar algunas líneas, y explorar las opciones.
+
+- [Get Started](https://rmarkdown.rstudio.com/lesson-1.html)
+
+- [Quick reference](https://www.rstudio.com/wp-content/uploads/2015/03/rmarkdown-reference.pdf)
+
+- [Cheatsheet](https://www.rstudio.com/wp-content/uploads/2016/03/rmarkdown-cheatsheet-2.0.pdf)
 
