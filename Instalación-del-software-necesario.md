@@ -6,8 +6,35 @@ R es un software para el análisis de datos. Es uno de los programas más popula
 
 En el link anterior, ubica tu sistema operativo, e instala R con derechos de administrador, siguiendo los pasos del instalador.
 
+**IMPORTANTE** Para todo instalador, debemos escoger aquel que corresponda con la arquitectura de la computadora. Generalmente, las nuevas computadoras son de 64-bit. Pero, debes verificarlo primero.
+
 ## RStudio
 
 RStudio es una organización que ha desarrollado una interfase para trabajar en **R**. Ellos mantienen un grupo de reconocidos desarrolladores del software y han creado paquetes realmente útiles. Durante el curso, vamos a utilizar muchos de ellos. Pero mientras tanto, [descarga RStudio aquí](https://www.rstudio.com/products/rstudio/download/). Asegúrate de encontrar el sistema operativo que corresponde a tu ordenador.
+
+Aquí un video que resume los pasos anteriores [Instalar R y RStudio en Windows](https://youtu.be/1WXgaa2Spp0)
+
+# LaTeX (procesador de texto)
+
+Latex (pronunciado Latec) es un programa diseñado para dar una presentación impecable a documentos científicos. Su aprendizaje es algo lento y tedioso, pero gracias a los desarrolladores de RStudio, podemos utilizar el poder de Latex, utilizando un lenguaje mucho más sencillo llamado *markdown*.
+
+En RStudio, escribiremos nuestros reportes en un archivo `.Rmd`, que significa *Rmarkdown*. Este es un paquete que permite la integración de *markdown* con trozos de código de **R**. Internamente, RStudio convierte los textos `.Rmd` a Latex (un archivo con extensión `.tex`. Luego, en el mismo proceso, este último archivo se convierte a un PDF con calidad de publicación.
+
+Latex manejará muchos elementos de formato por nosotros, como la numeración de figuras, secciones, ecuaciones, cuadros, etc. Y construirá tablas de contenido automáticamente si se lo pedimos. La edición de ecuaciones es una de las características más sobresalientes de Latex, y es muy utilizado en revistas científicas de matemática.
+
+[Descarga Latex](https://miktex.org/download). Observa tu sistema operativo y arquitectura.
+
+-  Instala el programa con derechos de administrador.
+
+-  Digita `miktex update (admin)`, en el menú de inicio y actualiza todos los paquetes.
+
+-  Digita `miktex package manager (admin)` en el menú inicio. Asegúrate de instalar `xetex`, `miktex-xetex` y `xetexfontinfo`. Esto es fundamental para correr las plantillas de los reportes que utilizaremos.
+
+# Paquetes de R
+
+Una vez en RStudio, buscamos 
+
+![Cómo instalar un paquete en R]("C:\localRepos\dinPob\docs\installPackage.png")
+
 
 
