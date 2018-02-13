@@ -54,3 +54,13 @@ Trata de modificar algunas líneas, y explorar las opciones.
 
 - [Cheatsheet](https://www.rstudio.com/wp-content/uploads/2016/03/rmarkdown-cheatsheet-2.0.pdf)
 
+# Prueba con plantillas APA
+
+En la consola de R digita las siguientes líneas:
+
+```
+install.packages("devtools")
+devtools::install_github("dawidh15/DMtemplates")
+```
+
+Luego busca `Archivo --> Nuevo Archivo --> R Markdown`. Luego, buscar la opción `Desde plantilla` (*From Template*), y escoger `Reporte APA (DMtemplates)`.  Escoge alguna carpeta para guardar los archivos. Luego da click en `knit`. Un reporte PDF con varios tips de escritura debería generarse.
