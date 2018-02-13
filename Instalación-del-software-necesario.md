@@ -22,6 +22,8 @@ Mendeley tiene una herramienta para uso directo en paquetes de oficina, como Mic
 
 [Descarga Mendeley aquí](https://www.mendeley.com/download-desktop/)
 
+Este [video](https://youtu.be/5Uc4e6ULzI4) muestra los pasos de instalación. Solo omite los pasos relacionados con la Universidad de Navarra, porque el tutorial está hecho para sus estudiantes. Todo lo demás, son procedimientos normales de instalación y uso. Durante el curso veremos específicamente, cómo utilizar *Mendeley* y *Rmarkdown*.
+
 ## Configuración de *Mendeley Desktop*
 
 -  Una vez instalado el programa, ve a `Tools` --> `Options` --> `Document Details`. 
@@ -35,8 +37,6 @@ Mendeley tiene una herramienta para uso directo en paquetes de oficina, como Mic
     -  `Enable Bibtex syncing`
 
     - `Create one Bibtex file per group`. (escoge una ruta apropiada)
-
-Este [video](https://youtu.be/5Uc4e6ULzI4) muestra los pasos de instalación. Solo omite los pasos relacionados con la Universidad de Navarra, porque el tutorial está hecho para sus estudiantes. Todo lo demás, son procedimientos normales de instalación y uso. Durante el curso veremos específicamente, cómo utilizar *Mendeley* y *Rmarkdown*.
 
 # LaTeX (procesador de texto)
 
