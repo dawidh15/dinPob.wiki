@@ -8,4 +8,4 @@ Durante el curso, también aprenderemos sobre las herramientas de trabajo colabo
 
 ## Material del curso
 
-En este repositorio, busca la carpeta `[dinPob/_book/dinPob.pdf](https://github.com/dawidh15/dinPob/blob/master/_book/dinPob.pdf)` para obtener siempre la versión más actualizada del material de clase. Deberías hacer esto una o dos veces a la semana, para verificar si existen nuevos cambios al material.
+En este repositorio, busca la carpeta [dinPob/_book/dinPob.pdf](https://github.com/dawidh15/dinPob/blob/master/_book/dinPob.pdf) para obtener siempre la versión más actualizada del material de clase. Deberías hacer esto una o dos veces a la semana, para verificar si existen nuevos cambios al material.
