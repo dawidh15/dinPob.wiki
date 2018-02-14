@@ -56,6 +56,28 @@ Latex manejará muchos elementos de formato por nosotros, como la numeración de
 
 **NOTA:** Si durante la instalación se piden permisos para instalar `Bibtex` y `MakeIndex`, dale OK. Son extensiones importantes que vamos a necesitar.
 
+# Git
+
+Git es el software para control de versión de nuestros proyectos. De esta forma, podemos tener la seguridad de que siempre trabajamos en la última versión de un proyecto. También facilita la detección y corrección de errores, en un documento.
+
+A diferencia de los sistemas tradicionales de revisión, Git controla una gran cantidad de tipos de archivos. Esto es muy útil al trabajar documentos de *Rmarkdown*, que involucran texto plano con trozos de código en R. Algo que no podríamos hacer de otra forma.
+
+La curva de aprendizaje en Git es algo lenta. Pero, para eso vamos a dedicar trabajo independiente y en clase. De manera, que todas las dudas se resuelvan en las primeras semanas, y así avanzar con el trabajo grupal e individual.
+
+Lo primero es descargar el software:
+
+-  [Windows](https://git-scm.com/download/win)
+
+-  [Mac](https://git-scm.com/download/mac)
+
+En Windows es muy importante verificar que el sistema sepa donde se encuentra el ejecutable de git. Si se sigue la instalación estándar, éste debería estar en la siguiente ruta `C:\Program files\Git\cmd`. Si fue instalado en otra carpeta, entonces debe buscar la dirección de la carpeta `cmd`.
+
+Posteriormente, vaya a `Panel de control\Todos los elementos de Panel de control\Sistema`. Busque a la izquierda un enlace a `Configuración avanzada del sistema`. Esto abrirá una ventana nueva. Busque `Opciones avanzadas`. Luego, haga click en `variables de entorno`. Dentro del cuadro de *variables del sistema*, ubique el cursor en `Path`. Luego haga click en `Editar`.
+
+Esto abrirá una nueva ventana. Si la ruta `C:\Program files\Git\cmd` (o la correspondiente en su ordenador) se encuentra dentro de las direcciones mostradas, todo está bien. De lo contrario, haga click en `Nuevo` y agregue la dirección. Finalmente, acepte todas las ventanas hasta regresar al *Panel de control*.
+
+Este procedimiento hace que RStudio sepa dónde buscar las funciones de Git.
+
 # Paquetes de R
 
 Una vez en RStudio, buscamos el panel de `paquetes` o *packages*, da click en `install` y digita `rmarkdown`. La casilla `instalar dependencias` debe estar marcada.
