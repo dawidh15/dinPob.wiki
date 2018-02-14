@@ -1,3 +1,10 @@
+# Consejos previos
+
+-   Para todo instalador, debemos escoger aquel que corresponda con la arquitectura de la computadora. Generalmente, las nuevas computadoras son de 64-bit. Pero, debes verificarlo primero.
+
+-  Antes de ejecutar el instalador de cualquier programa, da click derecho y escoge la opción de 'Ejecutar como administrador'.
+
+
 # Instalación de R
 
 R es un software para el análisis de datos. Es uno de los programas más populares para los biólogos y muchos otros profesionales de diferentes disciplinas. Inicialmente basado en un popular software comercial, R fue re-escrito y liberado como software libre. Debido a esto, miles de colaboradores han extendido R con diferentes funcionalidades, muchas de ellas en el campo de la biología. Esto también se debe al gran trabajo del núcleo de mantenedores, quienes han normalizado todo el proceso de extender las funcionalidades de R, y a organizaciones como RStudio, quienes han hecho accesible muchos de estos procedimientos.
@@ -5,8 +12,6 @@ R es un software para el análisis de datos. Es uno de los programas más popula
 [Descarga R aquí](https://cran.r-project.org/bin/)
 
 En el link anterior, ubica tu sistema operativo, e instala R con derechos de administrador, siguiendo los pasos del instalador.
-
-**IMPORTANTE** Para todo instalador, debemos escoger aquel que corresponda con la arquitectura de la computadora. Generalmente, las nuevas computadoras son de 64-bit. Pero, debes verificarlo primero.
 
 ## RStudio
 
