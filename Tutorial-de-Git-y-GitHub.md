@@ -42,11 +42,15 @@ Uno puede modificar un archivo y guardarlo las veces que uno quiera. Pero para q
 
 1. Se da click a `commit`.
 
+![Commit](https://github.com/dawidh15/dinPob/blob/master/figuras/Commit.png)
+
 ## Push y Pull
 
 **Push** es el equivalente de *cargar cambio* o *upload*. Quiere decir, que desde nuestro ordenador local, 'empujamos' los cambios al repositorio.
 
 **Pull** es el equivalente a *descargar cambios*. Hacemos esto si trabajamos en varios ordenadores, o con varios colaboradores. Esto 'hala' los cambios más recientes, y los fusiona con nuestro documento. De esta manera, nos aseguramos de trabajar siempre con la última versión.
+
+![Push, Pull](https://github.com/dawidh15/dinPob/blob/master/figuras/push%20and%20pull.png)
 
 ## Branch
 
