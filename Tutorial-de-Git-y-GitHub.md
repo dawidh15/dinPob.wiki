@@ -23,6 +23,16 @@ Revisa que esté bien, con el siguiente comando:
 ```
 git config --global --list
 ```
+***
+
+**NOTA: ** Más adelante necesitaremos resolver conflictos, cuando se cambien las mismas líneas en un archivo.  Por esto, escribimos:
+
+```
+git config --global merge.conflictstyle diff3
+```
+
+***
+
 
 Luego, en **RStudio**, genera una clave SSH para comunicarte con GitHub. Para ello ve a `Tools --> Global Options --> Git\SVN --> Create RSA key`. Luego, en la misma ventana ve a `View public key`, y copia el contenido.
 
