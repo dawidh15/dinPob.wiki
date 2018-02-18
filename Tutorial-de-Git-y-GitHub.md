@@ -25,7 +25,7 @@ git config --global --list
 ```
 ***
 
-**NOTA: ** Más adelante necesitaremos resolver conflictos, cuando se cambien las mismas líneas en un archivo.  Por esto, escribimos:
+**NOTA:** Más adelante necesitaremos resolver conflictos, cuando se cambien las mismas líneas en un archivo.  Por esto, escribimos:
 
 ```
 git config --global merge.conflictstyle diff3
