@@ -6,7 +6,7 @@ Tomado de [Hadley Wickhamh, R packages](http://r-pkgs.had.co.nz/git.html#git-pul
 
 ## General
 
-Un *Pull request* es un procedimiento utilizado para colaborar en un repositorio que no te pertenece, o para fusionar (*merge*) una rama alternativa, a tu línea de desarrollo principal. En resumen, los pasos para hacer un *pull request* son:
+Un *Pull request* es un procedimiento utilizado para colaborar en un repositorio que no te pertenece. Es decir, si colaboras en el repositorio de otra persona, y crees que los cambios que has hecho son relevantes para el trabajo del autor principal, puedes pedir que acepte tus cambios mediante un *pull request*. Para hacer un *pull request*, hay que seguir estos pasos:
 
 1.  Hacer una copia personal del repositorio de otra persona (*Fork*).
 
@@ -22,6 +22,8 @@ Un *Pull request* es un procedimiento utilizado para colaborar en un repositorio
 
 
 ## Pasos para hacer un *Fork*
+
+Un *Fork* es una copia **estática** del repositorio de otra persona. Es decir, para cualquier repositorio, puedes crear una copia para ti mismo, y modificarla (*si los permisos aplican*). También es utilizado para mantener una copia de un proyecto en tu disco duro, y mantenerla actualizada con los cambios del desarrollador principal, para lo cual, se debe sincronizar con el repositorio original.
 
 Desde tu usuario de **GitHub**, busca el repositorio externo en el que quieres colaborar. Una vez dentro del repositorio externo, busca el botón de `Fork`, presiona y escoge la cuenta a la cual vas a clonar el repositorio.
 
