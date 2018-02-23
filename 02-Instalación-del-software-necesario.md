@@ -51,13 +51,33 @@ En RStudio, escribiremos nuestros reportes en un archivo `.Rmd`, que significa *
 
 Latex manejará muchos elementos de formato por nosotros, como la numeración de figuras, secciones, ecuaciones, cuadros, etc. Y construirá tablas de contenido automáticamente si se lo pedimos. La edición de ecuaciones es una de las características más sobresalientes de Latex, y es muy utilizado en revistas científicas de matemática.
 
-[Descarga Latex](https://miktex.org/download). Observa tu sistema operativo y arquitectura.
+[Descarga Latex](https://miktex.org/download). Observa tu sistema operativo y arquitectura. Si te pregunta **Install packages on the fly**, click en `yes`.
 
 -  Instala el programa con derechos de administrador.
 
--  Digita `miktex update (admin)`, en el menú de inicio y actualiza todos los paquetes.
+-  Digita `miktex console`, en el menú de inicio.
 
--  Digita `miktex package manager (admin)` en el menú inicio. Asegúrate de instalar `xetex`, `miktex-xetex` y `xetexfontinfo`. Esto es fundamental para correr las plantillas de los reportes que utilizaremos.
+-  Click en `Restart as administrator`.
+
+-  Buscar la pestaña `Updates` y dar click en `check for updates`. Probablemente, primero actualice los archivos principales. Luego, hay que correr `check for updates` de nuevo, para actualizar los archivos secundarios.
+
+-  Ve a la pestaña `packages`, escribir `xetex` en el filtro, y asegurarse que los siguientes paquetes estén instalados:
+
+    - `ifxetex`
+
+    - `miktex-fribidixetex-bin-x64-2.9`
+
+    - `miktex-xetex`
+
+    - `miktex-xetex-bin-x64-2.9`
+
+    - `xetex`
+
+    - `xetex-pstricks`
+
+    - `xetexfontinfo`
+
+    - `xetexref`
 
 **NOTA:** Si durante la instalación se piden permisos para instalar `Bibtex` y `MakeIndex`, dale OK. Son extensiones importantes que vamos a necesitar.
 
