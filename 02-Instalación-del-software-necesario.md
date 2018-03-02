@@ -51,7 +51,7 @@ En RStudio, escribiremos nuestros reportes en un archivo `.Rmd`, que significa *
 
 Latex manejará muchos elementos de formato por nosotros, como la numeración de figuras, secciones, ecuaciones, cuadros, etc. Y construirá tablas de contenido automáticamente si se lo pedimos. La edición de ecuaciones es una de las características más sobresalientes de Latex, y es muy utilizado en revistas científicas de matemática.
 
-Se aconseja leer este [tutorial](https://miktex.org/howto/install-miktex) antes de la instalación:
+Se aconseja leer este [tutorial](https://miktex.org/howto/install-miktex) antes de la instalación. También es aconsejable instalar el [*Miktex Net Installer*](https://miktex.org/download). Este es un *asistente de instalación*. Si escoges instalación completa, entonces debes tener suficiente espacio en disco, y una buena conexión a Internet. Con este asistente primero se descargan los archivos, y luego hay que indicarle que instale esos archivos en la computadora.  Este [video](https://youtu.be/FxKtwdob2RQ) muestra cómo hacerlo con el *Net Installer* (hasta el minuto 3:00).
 
 [Descarga Latex](https://miktex.org/download). Observa tu sistema operativo y arquitectura. Si te pregunta **Install packages on the fly**, click en `yes`.
 
