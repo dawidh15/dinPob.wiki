@@ -51,6 +51,8 @@ En RStudio, escribiremos nuestros reportes en un archivo `.Rmd`, que significa *
 
 Latex manejará muchos elementos de formato por nosotros, como la numeración de figuras, secciones, ecuaciones, cuadros, etc. Y construirá tablas de contenido automáticamente si se lo pedimos. La edición de ecuaciones es una de las características más sobresalientes de Latex, y es muy utilizado en revistas científicas de matemática.
 
+Se aconseja leer este [tutorial](https://miktex.org/howto/install-miktex) antes de la instalación:
+
 [Descarga Latex](https://miktex.org/download). Observa tu sistema operativo y arquitectura. Si te pregunta **Install packages on the fly**, click en `yes`.
 
 -  Instala el programa con derechos de administrador.
@@ -79,7 +81,11 @@ Latex manejará muchos elementos de formato por nosotros, como la numeración de
 
     - `xetexref`
 
-**NOTA:** Si durante la instalación se piden permisos para instalar `Bibtex` y `MakeIndex`, dale OK. Son extensiones importantes que vamos a necesitar.
+**NOTA 1:** Si durante la instalación se piden permisos para instalar `Bibtex` y `MakeIndex`, dale OK. Son extensiones importantes que vamos a necesitar.
+
+**NOTA 2:** Mientras Miktex corre las actualizaciones, se deben cerrar todas las aplicaciones en Windows.
+
+**NOTA 3:** Reinicia la computadora, una vez que se instaló Miktex.
 
 # Git
 
@@ -95,13 +101,15 @@ Lo primero es descargar el software:
 
 -  [Mac](https://git-scm.com/download/mac)
 
-En Windows es muy importante verificar que el sistema sepa donde se encuentra el ejecutable de git. Si se sigue la instalación estándar, éste debería estar en la siguiente ruta `C:\Program files\Git\cmd`. Si fue instalado en otra carpeta, entonces debe buscar la dirección de la carpeta `cmd`.
+# Variables de entorno
+
+En Windows es muy importante verificar que el sistema sepa donde se encuentra el ejecutable de **Git**, y **Miktex**. Si se sigue la instalación estándar, **Git** debería estar en la siguiente ruta `C:\Program files\Git\cmd`, y **Miktex** debería estar en  `C:\Program Files\MiKTeX 2.9\miktex\bin\x64\`. Si fue instalado en otra carpeta, entonces debe buscar la dirección que corresponde.
 
 Posteriormente, vaya a `Panel de control\Todos los elementos de Panel de control\Sistema`. Busque a la izquierda un enlace a `Configuración avanzada del sistema`. Esto abrirá una ventana nueva. Busque `Opciones avanzadas`. Luego, haga click en `variables de entorno`. Dentro del cuadro de *variables del sistema*, ubique el cursor en `Path`. Luego haga click en `Editar`.
 
-Esto abrirá una nueva ventana. Si la ruta `C:\Program files\Git\cmd` (o la correspondiente en su ordenador) se encuentra dentro de las direcciones mostradas, todo está bien. De lo contrario, haga click en `Nuevo` y agregue la dirección. Finalmente, acepte todas las ventanas hasta regresar al *Panel de control*.
+Esto abrirá una nueva ventana. Si la ruta `C:\Program files\Git\cmd` (o la correspondiente en su ordenador), y  `C:\Program Files\MiKTeX 2.9\miktex\bin\x64\`, se encuentran dentro de las direcciones mostradas, todo está bien. De lo contrario, haga click en `Nuevo` y agregue la dirección. Finalmente, acepte todas las ventanas hasta regresar al *Panel de control*.
 
-Este procedimiento hace que RStudio sepa dónde buscar las funciones de Git.
+Este procedimiento hace que **RStudio** sepa dónde buscar las funciones de **Git** y **Miktex**.
 
 # Paquetes de R
 
