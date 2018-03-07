@@ -62,7 +62,7 @@ install.packages(c('tinytex', 'rmarkdown'))
 tinytex::install_tinytex()
 ```
 
-El programa se instalará automáticamente. Esto puede durar algunos minutos.
+El programa se instalará automáticamente. Esto puede durar algunos minutos. Más información sobre esta distribución [aquí](https://yihui.name/tinytex/).
 
 ## Miktex
 
