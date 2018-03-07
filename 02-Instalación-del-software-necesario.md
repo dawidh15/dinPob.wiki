@@ -51,6 +51,21 @@ En RStudio, escribiremos nuestros reportes en un archivo `.Rmd`, que significa *
 
 Latex manejará muchos elementos de formato por nosotros, como la numeración de figuras, secciones, ecuaciones, cuadros, etc. Y construirá tablas de contenido automáticamente si se lo pedimos. La edición de ecuaciones es una de las características más sobresalientes de Latex, y es muy utilizado en revistas científicas de matemática.
 
+## TinyTex (Recomendada)
+
+Existe una opción más conveniente para instalar **Latex**, desde **R** y **RStudio**. Esta es una distribución reciente, cuyo objetivo es distribuir una versión compacta de **Latex** y de fácil mantenimiento.
+
+Para instalar **TinyTex**, primero debes *desintalar* cualquier otra distribución de **Latex**. Luego abre **RStudio**, y corre las siguientes líneas:
+
+```
+install.packages(c('tinytex', 'rmarkdown'))
+tinytex::install_tinytex()
+```
+
+El programa se instalará automáticamente. Esto puede durar algunos minutos.
+
+## Miktex
+
 Se aconseja leer este [tutorial](https://miktex.org/howto/install-miktex) antes de la instalación. También es aconsejable instalar el [*Miktex Net Installer*](https://miktex.org/download). Este es un *asistente de instalación*. Si escoges instalación completa, entonces debes tener suficiente espacio en disco, y una buena conexión a Internet. Con este asistente primero se descargan los archivos, y luego hay que indicarle que instale esos archivos en la computadora.  Este [video](https://youtu.be/FxKtwdob2RQ) muestra cómo hacerlo con el *Net Installer* (hasta el minuto 3:00).
 
 [Descarga Latex](https://miktex.org/download). Observa tu sistema operativo y arquitectura. Si te pregunta **Install packages on the fly**, click en `yes`.
@@ -86,6 +101,8 @@ Se aconseja leer este [tutorial](https://miktex.org/howto/install-miktex) antes 
 **NOTA 2:** Mientras Miktex corre las actualizaciones, se deben cerrar todas las aplicaciones en Windows.
 
 **NOTA 3:** Reinicia la computadora, una vez que se instaló Miktex.
+
+
 
 # Git
 
