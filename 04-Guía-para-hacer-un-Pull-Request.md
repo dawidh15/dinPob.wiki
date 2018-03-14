@@ -99,12 +99,11 @@ Si tienes suficientes cambios importantes, y quieres pedirle al dueño del **ups
 
 - Luego, en **GitHub.com** busca la rama en tu repositorio. Y encuentra el botón de *Crear un Pull Request*.
 
-![New Pull request, paso 1](https://github.com/dawidh15/dinPob/blob/master/figuras/PullRequest1.png)
-
-
-![New Pull request, paso 2](https://github.com/dawidh15/dinPob/blob/master/figuras/PullRequest2.png)
+Busca la rama con los cambios importantes.
 
 ![New Pull request, paso 3](https://github.com/dawidh15/dinPob/blob/master/figuras/PullRequest4.png)
+
+Has un comentario que describa todos tus cambios.
 
 ![New Pull request, paso 4](https://github.com/dawidh15/dinPob/blob/master/figuras/PullRequest5.png)
 
