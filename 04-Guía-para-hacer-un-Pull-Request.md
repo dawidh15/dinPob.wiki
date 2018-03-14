@@ -99,6 +99,15 @@ Si tienes suficientes cambios importantes, y quieres pedirle al dueño del **ups
 
 - Luego, en **GitHub.com** busca la rama en tu repositorio. Y encuentra el botón de *Crear un Pull Request*.
 
+![New Pull request, paso 1](https://github.com/dawidh15/dinPob/blob/master/figuras/PullRequest1.png)
+
+
+![New Pull request, paso 2](https://github.com/dawidh15/dinPob/blob/master/figuras/PullRequest2.png)
+
+![New Pull request, paso 3](https://github.com/dawidh15/dinPob/blob/master/figuras/PullRequest4.png)
+
+![New Pull request, paso 4](https://github.com/dawidh15/dinPob/blob/master/figuras/PullRequest5.png)
+
 ## Después de un Pull Request
 
 Una vez que el desarrollador principal ha aceptado tus cambios, y los ha incorporado a la línea principal (**upstream**), debes actualizar tu repositorio local y tu repositorio remoto. Abre una terminal de **Git CMD**.
@@ -128,12 +137,5 @@ Si en este punto, ya no necesitas seguir trabajando en tu rama, puedes borrarla 
 
 - `git push origin --delete <mi_rama>` (borra la rama en el **origin**)
 
-![New Pull request, paso 1](https://github.com/dawidh15/dinPob/blob/master/figuras/PullRequest1.png)
 
-
-![New Pull request, paso 2](https://github.com/dawidh15/dinPob/blob/master/figuras/PullRequest2.png)
-
-![New Pull request, paso 3](https://github.com/dawidh15/dinPob/blob/master/figuras/PullRequest4.png)
-
-![New Pull request, paso 4](https://github.com/dawidh15/dinPob/blob/master/figuras/PullRequest5.png)
 
