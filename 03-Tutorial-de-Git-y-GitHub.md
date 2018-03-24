@@ -18,6 +18,15 @@ Lo primero es ir a *Inicio* y escribir "Git CMD", para abrir la consola de Git. 
 git config --global user.name "TU NOMBRE COMPLETO"
 git config --global user.email "TU DIRECCION DE E-MAIL"
 ```
+
+Si te gustó **Git**, y lo va a seguir utilizando, es recomendable instalar **Notepad ++** y utilizarlo como editor por defecto de **Git**. Esto se puede hacer desde el instalador, o en la consola con las siguientes líneas:
+
+```
+$ git config --global core.editor "'C:/Program Files/Notepad++/notepad++.exe' -multilnst -notabbar -nosession -noPlugin"
+```
+Esto hace que editar los comentarios sea más fácil, que con el editor por defecto.
+
+
 Revisa que esté bien, con el siguiente comando:
 
 ```
