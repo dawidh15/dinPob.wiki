@@ -40,7 +40,7 @@ También es posible utilizar el **Notepad** que viene por defecto en Windows. Es
 git config core.editor notepad
 ```
 
-Más adelante necesitaremos resolver conflictos, un colaborador haga cambios que compitan con los cambios de otro colaborador. Por ello, desde ahora escribiremos:
+Más adelante necesitaremos resolver conflictos. Por ejemplo, si un colaboramos en un proyecto, y el dueño del repositorio hace cambios que compiten nuestra versión del documento. Por ello, desde ahora escribiremos:
 
 ```
 git config --global merge.conflictstyle diff3
