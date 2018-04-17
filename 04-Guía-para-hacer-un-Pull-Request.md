@@ -83,7 +83,7 @@ Una vez que haz creado la rama, puedes hacer todos los cambios que quieras en el
 
 Uno de los principios de Git y la colaboración en línea, es que todos los colaboradores siempre deben tener los archivos actualizados entre sí. Como la línea de desarrollo principal le pertenece al dueño del repositorio externo (**upstream**), tu copia (`Fork`) debe estar siempre al día. De hecho, **Git** no te deja hacer un *Pull Request* si no estás sincronizado. Lo más sencillo es abrir una terminal de **Git CMD** y digitar:
 
-- `checkout master` (cambia de la rama de trabajo, al master local)
+- `git checkout master` (cambia de la rama de trabajo, al master local)
 
 - `git fetch upstream` (trae los cambios del desarrollador principal, a tu rama local)
 
