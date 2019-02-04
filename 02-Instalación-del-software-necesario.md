@@ -63,11 +63,14 @@ tinytex::install_tinytex()
 ```
 El proceso puede tardar hasta una hora. Primero nos advierte que en determinado momento saldrán dos errores, pero podemos ignorarlos.  Luego **debemos reiniciar RStudio** cuando el proceso termine.
 
-Para actualizar los paquetes, podemos utilizar el siguiente comando:
+### Actualizar paquetes
+
+**Latex**, al igual que R, utiliza paquetes para extender su funcionalidad. En algún momento, los paquetes pueden quedar desactualizados y causar problemas. Para actualizar los paquetes que utiliza el procesador de texto, podemos utilizar el siguiente comando:
 
 ```
 tinytex::tlmgr_update()    
 ```
+### Solución a problemas comunes
 
 Es posible que al correr un archivo *rmarkdown* nos aparezca el siguiente error:
 
@@ -94,11 +97,14 @@ Una vez ubicado el nombre del paquete de **Latex** que contiene el archivo, corr
 ```
 tlmgr_install('framed')  # Ojo, cambiar el nombre del paquete si en su caso es diferente.
 ```
+
 En un futuro, un documento que normalmente se procesaba con normalidad, puede arrojar el siguiente error:
 
+***
 ```
 Remote repository newer than local
 ```
+***
 
 En ese caso, la solución es actualizar `tinytex` con el siguiente comando en la terminal de R:
 
