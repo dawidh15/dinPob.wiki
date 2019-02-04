@@ -61,8 +61,53 @@ Para instalar **TinyTex**, primero debes *desintalar* cualquier otra distribuci�
 install.packages(c('tinytex', 'rmarkdown'))
 tinytex::install_tinytex()
 ```
+El proceso puede tardar hasta una hora. Primero nos advierte que en determinado momento saldrán dos errores, pero podemos ignorarlos.  Luego **debemos reiniciar RStudio** cuando el proceso termine.
 
-El programa se instalará automáticamente. Esto puede durar algunos minutos. Más información sobre esta distribución [aquí](https://yihui.name/tinytex/).
+Para actualizar los paquetes, podemos utilizar el siguiente comando:
+
+```
+tinytex::tlmgr_update()    
+```
+
+Es posible que al correr un archivo *rmarkdown* nos aparezca el siguiente error:
+
+***
+```
+! LaTeX Error: File `framed.sty' not found.
+
+Type X to quit or <RETURN> to proceed,
+or enter new name. (Default extension: sty)
+```
+***
+
+Observamos que hace falta un archivo llamado `framed.sty`, pero podría ser cualquier otro nombre.
+
+Lo que hacemos es correr los siguientes comandos
+
+```
+library(tinytex)
+tlmgr_search('/framed.sty')  # search for framed.sty
+```
+
+Una vez ubicado el nombre del paquete de **Latex** que contiene el archivo, corremos la siguiente línea:
+
+```
+tlmgr_install('framed')  # Ojo, cambiar el nombre del paquete si en su caso es diferente.
+```
+En un futuro, un documento que normalmente se procesaba con normalidad, puede arrojar el siguiente error:
+
+```
+Remote repository newer than local
+```
+
+En ese caso, la solución es actualizar `tinytex` con el siguiente comando en la terminal de R:
+
+```
+tinytex::reinstall_tinytex()
+```
+
+
+Click [aquí](https://yihui.name/tinytex/) para más información de `tinytex`.
 
 ## Miktex
 
