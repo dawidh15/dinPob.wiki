@@ -13,11 +13,17 @@ R es un software para el análisis de datos. Es uno de los programas más popula
 
 En el link anterior, ubica tu sistema operativo, e instala R con derechos de administrador, siguiendo los pasos del instalador.
 
-## RStudio
+# RStudio
 
 RStudio es una organización que ha desarrollado una interfase para trabajar en **R**. Ellos mantienen un grupo de reconocidos desarrolladores del software y han creado paquetes realmente útiles. Durante el curso, vamos a utilizar muchos de ellos. Pero mientras tanto, [descarga RStudio aquí](https://www.rstudio.com/products/rstudio/download/). Asegúrate de encontrar el sistema operativo que corresponde a tu ordenador.
 
-Aquí un video que resume los pasos anteriores [Instalar R y RStudio en Windows](https://youtu.be/1WXgaa2Spp0)
+Aquí un vídeo que resume los pasos anteriores [Instalar R y RStudio en Windows](https://youtu.be/1WXgaa2Spp0)
+
+# Libreoffice
+
+**Libreoffice** es un conjunto de programas y software de distribución libre que funciona como alternativa o complemento de MS Office. Utilizaremos **Libreoffice** sobretodo para utilizar el software **Base** que permite crear bases de datos locales, o crear una interfase (front-end) y conectarse a bases de datos existentes (back-end).
+
+Escoge la opción más reciente [aquí](https://www.libreoffice.org/download/download/)
 
 # Mendeley Desktop
 
@@ -45,7 +51,7 @@ Este [video](https://youtu.be/5Uc4e6ULzI4) muestra los pasos de instalación. So
 
 # LaTeX (procesador de texto)
 
-Latex (pronunciado Latec) es un programa diseñado para dar una presentación impecable a documentos científicos. Su aprendizaje es algo lento y tedioso, pero gracias a los desarrolladores de RStudio, podemos utilizar el poder de Latex, utilizando un lenguaje mucho más sencillo llamado *markdown*.
+Latex es un programa diseñado para dar una presentación impecable a documentos científicos. Su aprendizaje es algo lento y tedioso, pero gracias a los desarrolladores de RStudio, podemos utilizar el poder de Latex, utilizando un lenguaje mucho más sencillo llamado *markdown*.
 
 En RStudio, escribiremos nuestros reportes en un archivo `.Rmd`, que significa *Rmarkdown*. Este es un paquete que permite la integración de *markdown* con trozos de código de **R**. Internamente, RStudio convierte los textos `.Rmd` a Latex (un archivo con extensión `.tex`. Luego, en el mismo proceso, este último archivo se convierte a un PDF con calidad de publicación.
 
@@ -115,7 +121,7 @@ tinytex::reinstall_tinytex()
 
 Click [aquí](https://yihui.name/tinytex/) para más información de `tinytex`.
 
-## Miktex
+## Miktex (opcional, preferiblemente usar tinytex)
 
 Se aconseja leer este [tutorial](https://miktex.org/howto/install-miktex) antes de la instalación. También es aconsejable instalar el [*Miktex Net Installer*](https://miktex.org/download). Este es un *asistente de instalación*. Si escoges instalación completa, entonces debes tener suficiente espacio en disco, y una buena conexión a Internet. Con este asistente primero se descargan los archivos, y luego hay que indicarle que instale esos archivos en la computadora.  Este [video](https://youtu.be/FxKtwdob2RQ) muestra cómo hacerlo con el *Net Installer* (hasta el minuto 3:00).
 
