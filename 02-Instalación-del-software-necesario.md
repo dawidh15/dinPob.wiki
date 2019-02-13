@@ -9,7 +9,7 @@
 
 R es un software para el análisis de datos. Es uno de los programas más populares para los biólogos y muchos otros profesionales de diferentes disciplinas. Inicialmente basado en un popular software comercial, R fue re-escrito y liberado como software libre. Debido a esto, miles de colaboradores han extendido R con diferentes funcionalidades, muchas de ellas en el campo de la biología. Esto también se debe al gran trabajo del núcleo de mantenedores, quienes han normalizado todo el proceso de extender las funcionalidades de R, y a organizaciones como RStudio, quienes han hecho accesible muchos de estos procedimientos.
 
-[Descarga R aquí](https://cran.r-project.org/bin/)
+[Descarga R aquí](https://cran.r-project.org/bin/).  Si tienes problemas para encontrar el instalador apropiado, revisa la arquitectura de la computadora (32 bit o 64 bit) y escribe en un buscador como **Google**: *Download R for <Windows><Mac><Linux> <32><64>bit* (según tu sistema).
 
 En el link anterior, ubica tu sistema operativo, e instala R con derechos de administrador, siguiendo los pasos del instalador.
 
