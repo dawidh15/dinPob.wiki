@@ -224,3 +224,13 @@ Luego busca `Archivo --> Nuevo Archivo --> R Markdown`. Luego, buscar la opción
 
 
 ![Reporte Apa](https://github.com/dawidh15/dinPob/blob/master/figuras/newAPAreport.png)
+
+# Software útil
+
+## Maxima
+
+**Máxima** es un software libre que permite manipulaciones algebraicas de expresiones. A diferencia de **R**, cuyo funcionamiento se basa en el análisis numérico de cantidades, **Máxima** no necesita que se especifiquen cantidades numéricas a las expresiones.
+
+**Maxima** es útil para resolver una enorme cantidad de problemas, como: despejes algebraicos, encontrar límites, diferenciar, integrar, resolver ecuaciones diferenciales, entre otros. Es una herramienta muy útil, que no reemplaza el conocimiento matemático, pero sin duda agiliza la resolución de problemas.
+
+Descargar Máxima [aquí](http://maxima.sourceforge.net/download.html).
