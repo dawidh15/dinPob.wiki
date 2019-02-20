@@ -234,3 +234,5 @@ Luego busca `Archivo --> Nuevo Archivo --> R Markdown`. Luego, buscar la opción
 **Maxima** es útil para resolver una enorme cantidad de problemas, como: despejes algebraicos, encontrar límites, diferenciar, integrar, resolver ecuaciones diferenciales, entre otros. Es una herramienta muy útil, que no reemplaza el conocimiento matemático, pero sin duda agiliza la resolución de problemas.
 
 Descargar Máxima [aquí](http://maxima.sourceforge.net/download.html).
+
+[Libro gratis de Maxima](http://michel.gosse.free.fr/documentation/fichiers/maximabook.pdf).
