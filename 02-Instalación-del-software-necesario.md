@@ -104,7 +104,7 @@ Una vez ubicado el nombre del paquete de **Latex** que contiene el archivo, corr
 tlmgr_install('framed')  # Ojo, cambiar el nombre del paquete si en su caso es diferente.
 ```
 
-En un futuro, un documento que normalmente se procesaba con normalidad, puede arrojar el siguiente error:
+En un futuro, un documento que se procesaba con normalidad, puede arrojar el siguiente error:
 
 ***
 ```
