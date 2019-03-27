@@ -12,7 +12,7 @@ Para acceder a la línea de comandos, que llamaremos a partir de ahora: *la term
 
 **GitHub** es un sitio web donde se almacenan tus proyectos para colaborar con otras personas, o simplemente, para tener un respaldo en la nube. Uno no necesita de GitHub para trabajar con Git, es decir, uno puede llevar un control local de un proyecto en un ordenador determinado.
 
-Una excelente guía, en inglés, para utilizar Git, GitHub y RStudio se encuentra [aquí](http://r-pkgs.had.co.nz/git.html). Existe un libro gratis sobre el tema, que es bastante extensivo, y fue desarrollado por uno de los encargados de **GitHub**. [Ir al libro.](https://git-scm.com/book/en/v2)
+Una excelente guía, en inglés, para utilizar Git, GitHub y RStudio se encuentra [aquí](http://r-pkgs.had.co.nz/git.html). Una muy buena guía de Git se encuentra [aquí](https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud). Existe un libro gratis sobre el tema, que es bastante extensivo, y fue desarrollado por uno de los encargados de **GitHub**. [Ir al libro.](https://git-scm.com/book/en/v2)
 
 ## Crea una cuenta en GitHub
 
