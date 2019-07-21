@@ -161,6 +161,12 @@ B' > log.md
 
 La opción `--pretty=format:'<format_options>'` permite personalizar la salida de la bitácora de cambios. Una lista de opciones se encuentra [aquí](https://git-scm.com/docs/pretty-formats).  Al final de la línea, el trozo `> log.md` indica a git que queremos un archivo de texto llamado `log`, en formato **markdown** `.md`; por lo que creará este archivo en la carpeta del repositorio.
 
+Para hacer una bitácora de una etiqueta a otra, el proceso es similar al anterior:
+
+```
+git log <tag1>..<tag2> --pretty=format:'%ai : %s : %B' > log.md
+```
+
 Si únicamente queremos echar un vistazo a los cambios, podemos utilizar:
 
 ```
