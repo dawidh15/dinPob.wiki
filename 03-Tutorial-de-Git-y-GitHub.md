@@ -34,6 +34,12 @@ Las nuevas versiones de Git, incluyen una opción para instalar el **Notepad ++*
 $ git config --global core.editor "'C:/Program Files/Notepad++/notepad++.exe' -multilnst -notabbar -nosession -noPlugin"
 ```
 
+Otro buen editor, que ya viene instalado por defecto con Git, es el **Nano**.
+
+```
+git config core.editor "nano -w"
+```
+
 También es posible utilizar el **Notepad** que viene por defecto en Windows. Esta es la opción más sencilla. Podemos configurar que Git utilice Notepad, con el siguiente comando:
 
 ```
