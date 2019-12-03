@@ -161,8 +161,7 @@ $$ git log --pretty=format:"%h - %an, %ar : %s"
 Si queremos un archivo de texto (`.log`, `.txt`, `.md`) con todos los cambios a en un ámbito de fechas, podemos usar el siguiente comando (las fechas son un ejemplo, se deben cambiar por el ámbito de fechas deseado):
 
 ```
-git log --after '2018-12-01 00:00:00' --until '2019-04-01' --pretty=format:'%ai : %s : %
-B' > log.md
+git log --after '2018-12-01 00:00:00' --until '2019-04-01' --pretty=format:'%aN: %ai : %B' > log.md
 ```
 
 La opción `--pretty=format:'<format_options>'` permite personalizar la salida de la bitácora de cambios. Una lista de opciones se encuentra [aquí](https://git-scm.com/docs/pretty-formats).  Al final de la línea, el trozo `> log.md` indica a git que queremos un archivo de texto llamado `log`, en formato **markdown** `.md`; por lo que creará este archivo en la carpeta del repositorio.
@@ -170,7 +169,7 @@ La opción `--pretty=format:'<format_options>'` permite personalizar la salida d
 Para hacer una bitácora de una etiqueta a otra, el proceso es similar al anterior:
 
 ```
-git log <tag1>..<tag2> --pretty=format:'%ai : %s : %B' > log.md
+git log <tag1>..<tag2> --pretty=format:'%aN : %ai : %B' > log.md
 ```
 
 Si únicamente queremos echar un vistazo a los cambios, podemos utilizar:
